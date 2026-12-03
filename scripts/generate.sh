@@ -51,17 +51,15 @@ jq -c 'to_entries[]' "$METADATA_JSON" | while read -r entry; do
   unzip -q "$IPA_FILE" -d "$TMP_DIR"
 
   APP_PATH=$(find "$TMP_DIR/Payload" -name "*.app" -type d | head -n 1)
-  INFO_PLIST="$APP_PATH/Info.plist"
-
-  EXECUTABLE=$(defaults read "$INFO_PLIST" CFBundleExecutable 2>/dev/null || echo "")
-  BUNDLE_ID=$(defaults read "$INFO_PLIST" CFBundleIdentifier 2>/dev/null || echo "")
-  VERSION=$(defaults read "$INFO_PLIST" CFBundleShortVersionString 2>/dev/null || echo "")
-  MIN_OS_VERSION=$(defaults read "$INFO_PLIST" MinimumOSVersion 2>/dev/null || echo "")
-  ENTITLEMENTS_RAW=$(ldid -e "$APP_PATH/$EXECUTABLE" 2>/dev/null || echo '{}')
-  ENTITLEMENTS_JSON=$(echo "$ENTITLEMENTS_RAW" | plutil -convert json -o - - 2>/dev/null || echo '{}')
-  ENTITLEMENTS=$(echo "$ENTITLEMENTS_JSON" | jq 'keys' 2>/dev/null || echo '[]')
-  PRIVACY=$(plutil -convert json -o - "$INFO_PLIST" 2>/dev/null | jq 'to_entries | map(select(.key | test("^NS.*UsageDescription$")) | .value = (if .value == "" then "No usage description provided by app'\''s developer" else .value end)) | from_entries' 2> privacy_error.log || echo '{}')
-  SIZE=$(stat -f%z "$IPA_FILE" 2>/dev/null || echo 0)
+  IPA_INFO=$(python3 -I "$SCRIPT_DIR/ipa_info.py" "$APP_PATH")
+  BUNDLE_ID=$(echo "$IPA_INFO" | jq -r '.bundleIdentifier')
+  VERSION=$(echo "$IPA_INFO" | jq -r '.version')
+  MIN_OS_VERSION=$(echo "$IPA_INFO" | jq -r '.minOSVersion')
+  ENTITLEMENTS=$(echo "$IPA_INFO" | jq -c '.entitlements')
+  PRIVACY=$(echo "$IPA_INFO" | jq -c '.privacy')
+  echo "Entitlements by bundle:"
+  echo "$IPA_INFO" | jq -r '.entitlementsByBundle | to_entries[] | "  \(.key): \(.value | join(", "))"'
+  SIZE=$(wc -c < "$IPA_FILE" | tr -d ' ')
 
   FULL_APP_JSON=$(jq -n \
     --arg displayName "$DISPLAY_NAME" \

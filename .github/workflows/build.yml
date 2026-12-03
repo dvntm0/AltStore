@@ -6,11 +6,12 @@ on:
       - 'scripts/metadata.json'
       - 'scripts/template.json'
       - 'scripts/generate.sh'
+      - 'scripts/ipa_info.py'
   workflow_dispatch:
 
 jobs:
   generate:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     permissions:
       contents: write
 
@@ -19,7 +20,8 @@ jobs:
 
       - name: Install ldid
         run: |
-          brew install ldid
+          sudo curl -fsSL -o /usr/local/bin/ldid https://github.com/ProcursusTeam/ldid/releases/latest/download/ldid_linux_x86_64
+          sudo chmod +x /usr/local/bin/ldid
 
       - name: Generate files
         working-directory: ./scripts

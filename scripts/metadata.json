@@ -6,7 +6,7 @@
     "iconURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png",
     "ipaURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.2+21.50.4.ipa",
     "versionDescription": "YouTube Plus v6.0.2\n\n- Added App icon selection to Interface settings to change YouTube's app icon for supported devices\n- Added \"Remove past streams\" option to Feed settings to hide recordings of finished live streams from the feed\n- Added \"Sticky tab bar\" option to keep the tab bar visible while scrolling\n- Sleep timer durations are now grouped under \"End after...\"\n- Parental control improvements for latest versions\n- Fixed a crash when opening videos on latest versions\n- Fixed \"Skip content warning\" not working on newer YouTube versions\n- Fixed the native tab bar and Sleep timer/Parental control status bar compatibility\n- Native tab bar option is temporarily unavailable on iPhone Duo (no device)\n- Added \"Share device info\" to YouTube Plus settings: an archive with versions, tweak settings and loaded libraries for bug reports",
-    "date": "2026-12-15T017:30:00+03:00",
+    "date": "2026-12-15T17:30:00+03:00",
     "tintColor": "#E36678",
     "screenshots": [
       "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr1.jpg",
@@ -28,7 +28,7 @@
     "iconURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png",
     "ipaURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.2+21.32.4.ipa",
     "versionDescription": "YouTube Plus v6.0.2\n\n- Added App icon selection to Interface settings to change YouTube's app icon for supported devices\n- Added \"Remove past streams\" option to Feed settings to hide recordings of finished live streams from the feed\n- Added \"Sticky tab bar\" option to keep the tab bar visible while scrolling\n- Sleep timer durations are now grouped under \"End after...\"\n- Parental control improvements for latest versions\n- Fixed a crash when opening videos on latest versions\n- Fixed \"Skip content warning\" not working on newer YouTube versions\n- Fixed the native tab bar and Sleep timer/Parental control status bar compatibility\n- Native tab bar option is temporarily unavailable on iPhone Duo (no device)\n- Added \"Share device info\" to YouTube Plus settings: an archive with versions, tweak settings and loaded libraries for bug reports",
-    "date": "2026-12-15T017:30:00+03:00",
+    "date": "2026-12-15T17:30:00+03:00",
     "tintColor": "#E36678",
     "screenshots": [
       "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr1.jpg",
@@ -50,7 +50,7 @@
     "iconURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png",
     "ipaURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.2+20.21.6.ipa",
     "versionDescription": "YouTube Plus v6.0.2\n\n- Added App icon selection to Interface settings to change YouTube's app icon for supported devices\n- Added \"Remove past streams\" option to Feed settings to hide recordings of finished live streams from the feed\n- Added \"Sticky tab bar\" option to keep the tab bar visible while scrolling\n- Sleep timer durations are now grouped under \"End after...\"\n- Parental control improvements for latest versions\n- Fixed a crash when opening videos on latest versions\n- Fixed \"Skip content warning\" not working on newer YouTube versions\n- Fixed the native tab bar and Sleep timer/Parental control status bar compatibility\n- Native tab bar option is temporarily unavailable on iPhone Duo (no device)\n- Added \"Share device info\" to YouTube Plus settings: an archive with versions, tweak settings and loaded libraries for bug reports",
-    "date": "2026-12-15T017:30:00+03:00",
+    "date": "2026-12-15T17:30:00+03:00",
     "tintColor": "#E36678",
     "screenshots": [
       "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr1.jpg",
@@ -72,7 +72,7 @@
     "iconURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png",
     "ipaURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.2+19.20.2.ipa",
     "versionDescription": "YouTube Plus v6.0.2\n\n- Added App icon selection to Interface settings to change YouTube's app icon for supported devices\n- Added \"Remove past streams\" option to Feed settings to hide recordings of finished live streams from the feed\n- Added \"Sticky tab bar\" option to keep the tab bar visible while scrolling\n- Sleep timer durations are now grouped under \"End after...\"\n- Parental control improvements for latest versions\n- Fixed a crash when opening videos on latest versions\n- Fixed \"Skip content warning\" not working on newer YouTube versions\n- Fixed the native tab bar and Sleep timer/Parental control status bar compatibility\n- Native tab bar option is temporarily unavailable on iPhone Duo (no device)\n- Added \"Share device info\" to YouTube Plus settings: an archive with versions, tweak settings and loaded libraries for bug reports",
-    "date": "2026-12-15T017:30:00+03:00",
+    "date": "2026-12-15T17:30:00+03:00",
     "tintColor": "#E36678",
     "screenshots": [
       "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr1.jpg",
